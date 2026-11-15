@@ -1,106 +1,60 @@
-// Smooth Scrolling
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if(target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-    });
-});
-
-// Lightbox / Zoom Logic
+// LIGHTBOX INTERACTIVITY
 const lightbox = document.getElementById('lightbox');
-const lightboxClose = document.getElementById('lightbox-close');
-const lightboxMediaWrapper = document.getElementById('lightbox-media-wrapper');
-const lightboxTitle = document.getElementById('lightbox-title');
-const lightboxCategory = document.getElementById('lightbox-category');
-const projectItems = document.querySelectorAll('.project-item');
+const lbClose = document.getElementById('lb-close');
+const lbMediaBox = document.getElementById('lb-media-box');
+const lbTitle = document.getElementById('lb-title');
+const lbCat = document.getElementById('lb-cat');
+const cards = document.querySelectorAll('.card');
 
-function openLightbox(item) {
-    const type = item.getAttribute('data-media-type');
-    const title = item.getAttribute('data-title');
-    const category = item.getAttribute('data-category');
+cards.forEach(card => {
+  card.addEventListener('click', () => {
+    const type = card.getAttribute('data-type');
+    const title = card.getAttribute('data-title');
+    const cat = card.getAttribute('data-cat');
     
-    // Set text
-    lightboxTitle.textContent = title;
-    lightboxCategory.textContent = category;
+    lbTitle.textContent = title;
+    lbCat.textContent = cat;
+    lbMediaBox.innerHTML = '';
     
-    // Clear old media
-    lightboxMediaWrapper.innerHTML = '';
-    
-    // Build new media element based on type
     if (type === 'image') {
-        const src = item.getAttribute('data-media-src');
-        const img = document.createElement('img');
-        img.src = src;
-        img.className = 'lightbox-media';
-        lightboxMediaWrapper.appendChild(img);
-    } 
-    else if (type === 'video') {
-        const src = item.getAttribute('data-media-src');
-        const video = document.createElement('video');
-        video.src = src;
-        video.className = 'lightbox-media';
-        video.autoplay = true;
-        video.loop = true;
-        video.muted = true;
-        video.controls = true; // Let them control it when zoomed
-        lightboxMediaWrapper.appendChild(video);
-    }
-    else if (type === 'compare') {
-        // Special layout for Before & After
-        const beforeSrc = item.getAttribute('data-before-src');
-        const afterSrc = item.getAttribute('data-after-src');
-        
-        const container = document.createElement('div');
-        container.className = 'compare-container';
-        
-        container.innerHTML = `
-            <div>
-                <span>BEFORE</span>
-                <img src="${beforeSrc}" class="lightbox-media" style="max-height:60vh;">
-            </div>
-            <div>
-                <span>AFTER</span>
-                <img src="${afterSrc}" class="lightbox-media" style="max-height:60vh;">
-            </div>
-        `;
-        lightboxMediaWrapper.appendChild(container);
+      const src = card.getAttribute('data-src');
+      const img = document.createElement('img');
+      img.src = src;
+      img.className = 'lb-media';
+      lbMediaBox.appendChild(img);
+    } else if (type === 'video') {
+      const src = card.getAttribute('data-src');
+      const vid = document.createElement('video');
+      vid.src = src;
+      vid.className = 'lb-media';
+      vid.autoplay = true;
+      vid.loop = true;
+      vid.muted = true;
+      vid.controls = true;
+      lbMediaBox.appendChild(vid);
+    } else if (type === 'compare') {
+      const before = card.getAttribute('data-before');
+      const after = card.getAttribute('data-after');
+      const wrap = document.createElement('div');
+      wrap.className = 'lb-compare';
+      wrap.innerHTML = `
+        <div class="lb-half"><span>BEFORE</span><img src="${before}" class="lb-media" style="max-height:60vh;"></div>
+        <div class="lb-half"><span>AFTER</span><img src="${after}" class="lb-media" style="max-height:60vh;"></div>
+      `;
+      lbMediaBox.appendChild(wrap);
     }
     
-    // Show Lightbox
     lightbox.classList.add('active');
-    document.body.style.overflow = 'hidden'; // Stop background scrolling
+    document.body.style.overflow = 'hidden';
+  });
+});
+
+function closeLb() {
+  lightbox.classList.remove('active');
+  document.body.style.overflow = 'auto';
+  setTimeout(() => { lbMediaBox.innerHTML = ''; }, 300);
 }
 
-function closeLightbox() {
-    lightbox.classList.remove('active');
-    document.body.style.overflow = 'auto'; // Restore background scrolling
-    
-    // Clear inner HTML after fade out to stop videos playing in background
-    setTimeout(() => {
-        lightboxMediaWrapper.innerHTML = '';
-    }, 400);
-}
-
-// Event Listeners
-projectItems.forEach(item => {
-    item.addEventListener('click', () => openLightbox(item));
-});
-
-lightboxClose.addEventListener('click', closeLightbox);
-
-// Close when clicking the dark background (outside the image/video)
-lightbox.addEventListener('click', (e) => {
-    if(e.target === lightbox) {
-        closeLightbox();
-    }
-});
-
-// Close with Escape key
-document.addEventListener('keydown', (e) => {
-    if(e.key === 'Escape' && lightbox.classList.contains('active')) {
-        closeLightbox();
-    }
-});
+lbClose.addEventListener('click', closeLb);
+lightbox.addEventListener('click', (e) => { if(e.target === lightbox) closeLb(); });
+document.addEventListener('keydown', (e) => { if(e.key === 'Escape') closeLb(); });

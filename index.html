@@ -3,643 +3,469 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vaishnavi Dwivedi — First-year B.Sc. IT student specializing in Cyber Security and Digital Forensics at Vidhyadeep University. Portfolio of creative design, technical foundations, and professional skills.">
-  <title>Vaishnavi Dwivedi | Technology, Security &amp; Design</title>
-
-  <!-- Typography: Editorial Grotesk & Technical Monospace -->
+  <title>Vaishnavi Dwivedi | Portfolio &amp; Creative Works</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Sticky Top Editorial Navigation -->
-  <header class="site-header" id="navbar">
+  <!-- HEADER -->
+  <header class="site-header">
     <div class="nav-container">
       <a href="#hero" class="nav-brand">
-        <span class="brand-monogram">VD</span>
-        <span class="brand-text">VAISHNAVI DWIVEDI</span>
+        <span class="brand-mono">VD</span>
+        <span class="brand-name">VAISHNAVI DWIVEDI</span>
       </a>
-
-      <nav class="nav-menu" id="navMenu">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#work" class="nav-link">Work</a>
-        <a href="#copywriting" class="nav-link">Copywriting</a>
-        <a href="#resume" class="nav-link">Resume</a>
-        <a href="#contact" class="nav-link nav-cta-mobile">Contact</a>
+      <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#copywriting">Copywriting</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <div class="nav-actions">
-        <a href="#contact" class="btn-nav-desktop">Let's Connect &rarr;</a>
-      </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-      <div class="container hero-container">
-        <div class="hero-content">
-          <div class="hero-meta-badge">
-            <span class="status-marker"></span>
-            <span>PORTFOLIO / 2026 &mdash; ANKLESHWAR, GUJARAT, INDIA</span>
-          </div>
-
-          <h1 class="hero-title">
-            Hello, I'm <br>
-            <span class="editorial-emphasis">Vaishnavi Dwivedi.</span>
-          </h1>
-
-          <p class="hero-introduction">
-            A technology student, creative thinker and aspiring cybersecurity professional, exploring the intersection of technology, creativity and digital innovation.
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="badge">PORTFOLIO / 2026 &mdash; ANKLESHWAR, INDIA</div>
+          <h1 class="hero-title">Digital Design, <br><span class="italic">Media &amp; Tech.</span></h1>
+          <p class="hero-desc">
+            First-year B.Sc. IT student specializing in Cyber Security &amp; Data Forensics, blending technical structure with high-end monochrome visual design.
           </p>
-
-          <div class="hero-standing">
-            <span class="standing-label">CURRENT STATUS:</span>
-            <span class="standing-text">First-Year B.Sc. IT &bull; Cyber Security &amp; Data Forensics</span>
-          </div>
-
-          <div class="hero-actions">
-            <a href="#work" class="btn-primary">Explore My Work &darr;</a>
-            <a href="assets/resume.pdf" class="btn-secondary" download="resume.pdf">Download Resume &nearr;</a>
+          <div class="hero-btns">
+            <a href="#work" class="btn btn-primary">Explore Works ↓</a>
+            <a href="assets/resume.pdf" class="btn btn-secondary" download>Download CV ↗</a>
           </div>
         </div>
-
-        <div class="hero-visual">
-          <div class="portrait-frame">
-            <div class="portrait-wrapper">
-              <img src="assets/profile.jpg" alt="Vaishnavi Dwivedi" class="portrait-image">
-            </div>
-            <div class="portrait-tag">
-              <span>FIG 01. / PROFILE</span>
-            </div>
-          </div>
+        <div class="hero-img-box">
+          <img src="assets/profile.jpg" alt="Vaishnavi Dwivedi" class="hero-portrait">
+          <div class="hero-caption">FIG 01. / PROFILE</div>
         </div>
       </div>
     </section>
 
-    <!-- EXPANDED MEDIA GALLERY SECTION -->
-    <section class="section work-section" id="work">
+    <!-- WORK GALLERY -->
+    <section class="section" id="work">
       <div class="container">
-        <div class="section-label">03 / SELECTED WORK</div>
-        <div class="work-header-row">
-          <div>
-            <h2 class="section-title">Visual Portfolio</h2>
-            <p class="section-description">
-              A comprehensive showcase of motion concepts, industrial retouching, editorial covers, B2B campaigns, and social media creatives. Click any image or video to expand it.
-            </p>
-          </div>
+        <div class="section-header">
+          <span class="section-num">01 / GALLERY</span>
+          <h2 class="section-title">Visual Portfolio</h2>
+          <p class="section-sub">Tap any item to launch fullscreen zoom inspection.</p>
         </div>
 
-        <!-- SUBSECTION: VIDEOS & ADS -->
-        <div class="portfolio-category">
-          <h3 class="category-heading">Motion Concepts &amp; YouTube Ads</h3>
-          <div class="portfolio-grid">
-            <article class="project-item" data-media-type="video" data-media-src="assets/projects/perfume-botanical.mp4" data-title="Bayolle Parfum - Botanical Splash" data-category="Video Concept">
-              <div class="media-container hover-zoom">
-                <video autoplay loop muted playsinline class="portfolio-media">
-                  <source src="assets/projects/perfume-botanical.mp4" type="video/mp4">
-                </video>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+        <!-- MOTION & ADS -->
+        <div class="category">
+          <h3 class="cat-title">Motion Concepts &amp; Video Ads</h3>
+          <div class="grid">
+            <article class="card" data-type="video" data-src="assets/projects/perfume-botanical.mp4" data-title="Bayolle Parfum - Botanical Splash" data-cat="Video Concept">
+              <div class="media-wrap">
+                <video autoplay loop muted playsinline class="media-el"><source src="assets/projects/perfume-botanical.mp4" type="video/mp4"></video>
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Video Concept</span>
-                <h3 class="project-title">Bayolle Parfum - Botanical Splash</h3>
+              <div class="card-meta">
+                <span class="pill">Video Concept</span>
+                <h4>Bayolle Parfum - Botanical Splash</h4>
               </div>
             </article>
-
-            <article class="project-item" data-media-type="video" data-media-src="assets/projects/yt-video-01.mp4" data-title="YouTube Creative - Project 01" data-category="YouTube Content">
-              <div class="media-container hover-zoom">
-                <video autoplay loop muted playsinline class="portfolio-media">
-                  <source src="assets/projects/yt-video-01.mp4" type="video/mp4">
-                </video>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="video" data-src="assets/projects/yt-video-01.mp4" data-title="YouTube Creative - Project 01" data-cat="YouTube Content">
+              <div class="media-wrap">
+                <video autoplay loop muted playsinline class="media-el"><source src="assets/projects/yt-video-01.mp4" type="video/mp4"></video>
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">YouTube Content</span>
-                <h3 class="project-title">YouTube Creative - Project 01</h3>
+              <div class="card-meta">
+                <span class="pill">YouTube Content</span>
+                <h4>YouTube Creative - Project 01</h4>
               </div>
             </article>
-
-            <article class="project-item" data-media-type="video" data-media-src="assets/projects/yt-video-02.mp4" data-title="YouTube Creative - Project 02" data-category="YouTube Content">
-              <div class="media-container hover-zoom">
-                <video autoplay loop muted playsinline class="portfolio-media">
-                  <source src="assets/projects/yt-video-02.mp4" type="video/mp4">
-                </video>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="video" data-src="assets/projects/yt-video-02.mp4" data-title="YouTube Creative - Project 02" data-cat="YouTube Content">
+              <div class="media-wrap">
+                <video autoplay loop muted playsinline class="media-el"><source src="assets/projects/yt-video-02.mp4" type="video/mp4"></video>
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">YouTube Content</span>
-                <h3 class="project-title">YouTube Creative - Project 02</h3>
+              <div class="card-meta">
+                <span class="pill">YouTube Content</span>
+                <h4>YouTube Creative - Project 02</h4>
               </div>
             </article>
-            
-            <article class="project-item" data-media-type="video" data-media-src="assets/projects/festival-video.mp4" data-title="Festival Celebration Video" data-category="Motion Graphics">
-              <div class="media-container hover-zoom">
-                <video autoplay loop muted playsinline class="portfolio-media">
-                  <source src="assets/projects/festival-video.mp4" type="video/mp4">
-                </video>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="video" data-src="assets/projects/festival-video.mp4" data-title="Festival Celebration Video" data-cat="Motion Graphics">
+              <div class="media-wrap">
+                <video autoplay loop muted playsinline class="media-el"><source src="assets/projects/festival-video.mp4" type="video/mp4"></video>
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Motion Graphics</span>
-                <h3 class="project-title">Festival Celebration Video</h3>
+              <div class="card-meta">
+                <span class="pill">Motion Graphics</span>
+                <h4>Festival Celebration Video</h4>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- SUBSECTION: INDUSTRIAL RETOUCHING (BEFORE & AFTER) -->
-        <div class="portfolio-category">
-          <h3 class="category-heading">Industrial Retouching &amp; Clean-ups (Before &amp; After)</h3>
-          <div class="portfolio-grid">
+        <!-- 10 INDUSTRIAL RETOUCHING SLOTS (BEFORE / AFTER) -->
+        <div class="category">
+          <h3 class="cat-title">Industrial Retouching &amp; Clean-ups (Before &amp; After)</h3>
+          <div class="grid">
 
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-01.jpg" data-after-src="assets/projects/retouch-after-01.jpg" data-title="Tinita / Steelcon Retouch 01" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-01.jpg" alt="Before 1" class="portfolio-media retouch-media" loading="lazy">
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-01.jpg" data-after="assets/projects/retouch-after-01.jpg" data-title="Tinita / Steelcon Retouch 01" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-01.jpg" alt="Before 1" class="media-el sub-img" loading="lazy">
                 </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-01.jpg" alt="After 1" class="portfolio-media retouch-media" loading="lazy">
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-01.jpg" alt="After 1" class="media-el sub-img" loading="lazy">
                 </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 01</h3>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 01</h4>
               </div>
             </article>
 
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-02.jpg" data-after-src="assets/projects/retouch-after-02.jpg" data-title="Tinita / Steelcon Retouch 02" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-02.jpg" alt="Before 2" class="portfolio-media retouch-media" loading="lazy">
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-02.jpg" data-after="assets/projects/retouch-after-02.jpg" data-title="Tinita / Steelcon Retouch 02" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-02.jpg" alt="Before 2" class="media-el sub-img" loading="lazy">
                 </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-02.jpg" alt="After 2" class="portfolio-media retouch-media" loading="lazy">
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-02.jpg" alt="After 2" class="media-el sub-img" loading="lazy">
                 </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 02</h3>
-              </div>
-            </article>
-
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-03.jpg" data-after-src="assets/projects/retouch-after-03.jpg" data-title="Tinita / Steelcon Retouch 03" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-03.jpg" alt="Before 3" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-03.jpg" alt="After 3" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 03</h3>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 02</h4>
               </div>
             </article>
 
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-04.jpg" data-after-src="assets/projects/retouch-after-04.jpg" data-title="Tinita / Steelcon Retouch 04" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-04.jpg" alt="Before 4" class="portfolio-media retouch-media" loading="lazy">
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-03.jpg" data-after="assets/projects/retouch-after-03.jpg" data-title="Tinita / Steelcon Retouch 03" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-03.jpg" alt="Before 3" class="media-el sub-img" loading="lazy">
                 </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-04.jpg" alt="After 4" class="portfolio-media retouch-media" loading="lazy">
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-03.jpg" alt="After 3" class="media-el sub-img" loading="lazy">
                 </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 04</h3>
-              </div>
-            </article>
-
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-05.jpg" data-after-src="assets/projects/retouch-after-05.jpg" data-title="Tinita / Steelcon Retouch 05" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-05.jpg" alt="Before 5" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-05.jpg" alt="After 5" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 05</h3>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 03</h4>
               </div>
             </article>
 
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-06.jpg" data-after-src="assets/projects/retouch-after-06.jpg" data-title="Tinita / Steelcon Retouch 06" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-06.jpg" alt="Before 6" class="portfolio-media retouch-media" loading="lazy">
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-04.jpg" data-after="assets/projects/retouch-after-04.jpg" data-title="Tinita / Steelcon Retouch 04" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-04.jpg" alt="Before 4" class="media-el sub-img" loading="lazy">
                 </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-06.jpg" alt="After 6" class="portfolio-media retouch-media" loading="lazy">
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-04.jpg" alt="After 4" class="media-el sub-img" loading="lazy">
                 </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 06</h3>
-              </div>
-            </article>
-
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-07.jpg" data-after-src="assets/projects/retouch-after-07.jpg" data-title="Tinita / Steelcon Retouch 07" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-07.jpg" alt="Before 7" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-07.jpg" alt="After 7" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 07</h3>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 04</h4>
               </div>
             </article>
 
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-08.jpg" data-after-src="assets/projects/retouch-after-08.jpg" data-title="Tinita / Steelcon Retouch 08" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-08.jpg" alt="Before 8" class="portfolio-media retouch-media" loading="lazy">
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-05.jpg" data-after="assets/projects/retouch-after-05.jpg" data-title="Tinita / Steelcon Retouch 05" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-05.jpg" alt="Before 5" class="media-el sub-img" loading="lazy">
                 </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-08.jpg" alt="After 8" class="portfolio-media retouch-media" loading="lazy">
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-05.jpg" alt="After 5" class="media-el sub-img" loading="lazy">
                 </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 08</h3>
-              </div>
-            </article>
-
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-09.jpg" data-after-src="assets/projects/retouch-after-09.jpg" data-title="Tinita / Steelcon Retouch 09" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-09.jpg" alt="Before 9" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-09.jpg" alt="After 9" class="portfolio-media retouch-media" loading="lazy">
-                </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 09</h3>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 05</h4>
               </div>
             </article>
 
-            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-10.jpg" data-after-src="assets/projects/retouch-after-10.jpg" data-title="Tinita / Steelcon Retouch 10" data-category="Photo Clean-up">
-              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
-                  <img src="assets/projects/retouch-before-10.jpg" alt="Before 10" class="portfolio-media retouch-media" loading="lazy">
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-06.jpg" data-after="assets/projects/retouch-after-06.jpg" data-title="Tinita / Steelcon Retouch 06" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-06.jpg" alt="Before 6" class="media-el sub-img" loading="lazy">
                 </div>
-                <div style="width: 50%;">
-                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
-                  <img src="assets/projects/retouch-after-10.jpg" alt="After 10" class="portfolio-media retouch-media" loading="lazy">
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-06.jpg" alt="After 6" class="media-el sub-img" loading="lazy">
                 </div>
-                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Photo Clean-up</span>
-                <h3 class="project-title">Tinita / Steelcon Retouch 10</h3>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 06</h4>
+              </div>
+            </article>
+
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-07.jpg" data-after="assets/projects/retouch-after-07.jpg" data-title="Tinita / Steelcon Retouch 07" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-07.jpg" alt="Before 7" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-07.jpg" alt="After 7" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
+              </div>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 07</h4>
+              </div>
+            </article>
+
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-08.jpg" data-after="assets/projects/retouch-after-08.jpg" data-title="Tinita / Steelcon Retouch 08" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-08.jpg" alt="Before 8" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-08.jpg" alt="After 8" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
+              </div>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 08</h4>
+              </div>
+            </article>
+
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-09.jpg" data-after="assets/projects/retouch-after-09.jpg" data-title="Tinita / Steelcon Retouch 09" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-09.jpg" alt="Before 9" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-09.jpg" alt="After 9" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
+              </div>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 09</h4>
+              </div>
+            </article>
+
+            <article class="card" data-type="compare" data-before="assets/projects/retouch-before-10.jpg" data-after="assets/projects/retouch-after-10.jpg" data-title="Tinita / Steelcon Retouch 10" data-cat="Photo Clean-up">
+              <div class="media-wrap compare-box">
+                <div class="half">
+                  <span class="ba-label">BEFORE</span>
+                  <img src="assets/projects/retouch-before-10.jpg" alt="Before 10" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="half">
+                  <span class="ba-label">AFTER</span>
+                  <img src="assets/projects/retouch-after-10.jpg" alt="After 10" class="media-el sub-img" loading="lazy">
+                </div>
+                <div class="overlay"><span>🔍 Compare Fullscreen</span></div>
+              </div>
+              <div class="card-meta">
+                <span class="pill">Photo Clean-up</span>
+                <h4>Tinita / Steelcon Retouch 10</h4>
               </div>
             </article>
 
           </div>
         </div>
 
-        <!-- SUBSECTION: SUBHASRI PIGMENTS COVERS -->
-        <div class="portfolio-category">
-          <h3 class="category-heading">Editorial &amp; Print Design</h3>
-          <div class="portfolio-grid">
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-front-cover.jpg" data-title="Subhasri Pigments - Front Cover" data-category="Book Cover Design">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/subhasri-front-cover.jpg" alt="Subhasri Front Cover" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+        <!-- SUBHASRI COVERS -->
+        <div class="category">
+          <h3 class="cat-title">Editorial &amp; Print Design (Subhasri Pigments)</h3>
+          <div class="grid">
+            <article class="card" data-type="image" data-src="assets/projects/subhasri-front-cover.jpg" data-title="Subhasri Pigments - Front Cover" data-cat="Book Cover Design">
+              <div class="media-wrap">
+                <img src="assets/projects/subhasri-front-cover.jpg" alt="Front Cover" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Book Cover Design</span>
-                <h3 class="project-title">Subhasri Pigments - Front Cover</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Book Cover</span><h4>Subhasri - Front Cover</h4></div>
             </article>
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-back-01.jpg" data-title="Subhasri Pigments - Back Cover 1" data-category="Book Cover Design">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/subhasri-back-01.jpg" alt="Subhasri Back Cover 1" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/subhasri-back-01.jpg" data-title="Subhasri Pigments - Back Cover 1" data-cat="Book Cover Design">
+              <div class="media-wrap">
+                <img src="assets/projects/subhasri-back-01.jpg" alt="Back 1" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Book Cover Design</span>
-                <h3 class="project-title">Subhasri Pigments - Back Cover 1</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Book Cover</span><h4>Subhasri - Back Cover 01</h4></div>
             </article>
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-back-02.jpg" data-title="Subhasri Pigments - Back Cover 2" data-category="Book Cover Design">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/subhasri-back-02.jpg" alt="Subhasri Back Cover 2" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/subhasri-back-02.jpg" data-title="Subhasri Pigments - Back Cover 2" data-cat="Book Cover Design">
+              <div class="media-wrap">
+                <img src="assets/projects/subhasri-back-02.jpg" alt="Back 2" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Book Cover Design</span>
-                <h3 class="project-title">Subhasri Pigments - Back Cover 2</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Book Cover</span><h4>Subhasri - Back Cover 02</h4></div>
             </article>
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-back-03.jpg" data-title="Subhasri Pigments - Back Cover 3" data-category="Book Cover Design">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/subhasri-back-03.jpg" alt="Subhasri Back Cover 3" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/subhasri-back-03.jpg" data-title="Subhasri Pigments - Back Cover 3" data-cat="Book Cover Design">
+              <div class="media-wrap">
+                <img src="assets/projects/subhasri-back-03.jpg" alt="Back 3" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Book Cover Design</span>
-                <h3 class="project-title">Subhasri Pigments - Back Cover 3</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Book Cover</span><h4>Subhasri - Back Cover 03</h4></div>
             </article>
           </div>
         </div>
-        
-        <!-- SUBSECTION: E-INCARNATION CAMPAIGNS -->
-        <div class="portfolio-category">
-          <h3 class="category-heading">E-Incarnation Campaigns</h3>
-          <div class="portfolio-grid">
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-01.jpg" data-title="E-Incarnation Creative 01" data-category="Social Media Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/e-incarnation-01.jpg" alt="E-Incarnation Post 1" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+        <!-- E-INCARNATION (5 POSTS) -->
+        <div class="category">
+          <h3 class="cat-title">E-Incarnation Campaigns</h3>
+          <div class="grid">
+
+            <article class="card" data-type="image" data-src="assets/projects/e-incarnation-01.jpg" data-title="E-Incarnation Creative 01" data-cat="Social Media Campaign">
+              <div class="media-wrap">
+                <img src="assets/projects/e-incarnation-01.jpg" alt="E-Incarnation 1" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media Campaign</span>
-                <h3 class="project-title">E-Incarnation Creative 01</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Campaign</span><h4>E-Incarnation Creative 01</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-02.jpg" data-title="E-Incarnation Creative 02" data-category="Social Media Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/e-incarnation-02.jpg" alt="E-Incarnation Post 2" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/e-incarnation-02.jpg" data-title="E-Incarnation Creative 02" data-cat="Social Media Campaign">
+              <div class="media-wrap">
+                <img src="assets/projects/e-incarnation-02.jpg" alt="E-Incarnation 2" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media Campaign</span>
-                <h3 class="project-title">E-Incarnation Creative 02</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Campaign</span><h4>E-Incarnation Creative 02</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-03.jpg" data-title="E-Incarnation Creative 03" data-category="Social Media Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/e-incarnation-03.jpg" alt="E-Incarnation Post 3" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/e-incarnation-03.jpg" data-title="E-Incarnation Creative 03" data-cat="Social Media Campaign">
+              <div class="media-wrap">
+                <img src="assets/projects/e-incarnation-03.jpg" alt="E-Incarnation 3" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media Campaign</span>
-                <h3 class="project-title">E-Incarnation Creative 03</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Campaign</span><h4>E-Incarnation Creative 03</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-04.jpg" data-title="E-Incarnation Creative 04" data-category="Social Media Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/e-incarnation-04.jpg" alt="E-Incarnation Post 4" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/e-incarnation-04.jpg" data-title="E-Incarnation Creative 04" data-cat="Social Media Campaign">
+              <div class="media-wrap">
+                <img src="assets/projects/e-incarnation-04.jpg" alt="E-Incarnation 4" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media Campaign</span>
-                <h3 class="project-title">E-Incarnation Creative 04</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Campaign</span><h4>E-Incarnation Creative 04</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-05.jpg" data-title="E-Incarnation Creative 05" data-category="Social Media Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/e-incarnation-05.jpg" alt="E-Incarnation Post 5" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+            <article class="card" data-type="image" data-src="assets/projects/e-incarnation-05.jpg" data-title="E-Incarnation Creative 05" data-cat="Social Media Campaign">
+              <div class="media-wrap">
+                <img src="assets/projects/e-incarnation-05.jpg" alt="E-Incarnation 5" class="media-el" loading="lazy">
+                <div class="overlay"><span>🔍 Zoom Fullscreen</span></div>
               </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media Campaign</span>
-                <h3 class="project-title">E-Incarnation Creative 05</h3>
-              </div>
+              <div class="card-meta"><span class="pill">Campaign</span><h4>E-Incarnation Creative 05</h4></div>
             </article>
 
           </div>
         </div>
 
-        <!-- SUBSECTION: EXPO & B2B CAMPAIGNS -->
-        <div class="portfolio-category">
-          <h3 class="category-heading">B2B Campaigns &amp; LinkedIn Creatives</h3>
-          <div class="portfolio-grid">
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/expo-naftech.jpg" data-title="Naftech Expo Promotion" data-category="Expo Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/expo-naftech.jpg" alt="Naftech Expo Post" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Expo Campaign</span>
-                <h3 class="project-title">Naftech Expo Promotion</h3>
-              </div>
+        <!-- B2B & EXPO -->
+        <div class="category">
+          <h3 class="cat-title">B2B Campaigns &amp; Expo Creatives</h3>
+          <div class="grid">
+            <article class="card" data-type="image" data-src="assets/projects/expo-naftech.jpg" data-title="Naftech Expo Promotion" data-cat="Expo Campaign">
+              <div class="media-wrap"><img src="assets/projects/expo-naftech.jpg" alt="Naftech" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Expo</span><h4>Naftech Expo Promotion</h4></div>
             </article>
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/steelcon-export.jpg" data-title="Steelcon - Export Milestone" data-category="B2B Campaign">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/steelcon-export.jpg" alt="Steelcon Export Milestone" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">B2B Campaign</span>
-                <h3 class="project-title">Steelcon - Export Milestone</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/steelcon-export.jpg" data-title="Steelcon - Export Milestone" data-cat="B2B Campaign">
+              <div class="media-wrap"><img src="assets/projects/steelcon-export.jpg" alt="Steelcon Export" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">B2B</span><h4>Steelcon - Export Milestone</h4></div>
             </article>
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/tinita-bhoomipujan.jpg" data-title="Tinita - Bhoomi Pujan Ceremony" data-category="LinkedIn Creative">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/tinita-bhoomipujan.jpg" alt="Tinita Bhoomi Pujan" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">LinkedIn Creative</span>
-                <h3 class="project-title">Tinita - Bhoomi Pujan Ceremony</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/tinita-bhoomipujan.jpg" data-title="Tinita - Bhoomi Pujan Ceremony" data-cat="LinkedIn Creative">
+              <div class="media-wrap"><img src="assets/projects/tinita-bhoomipujan.jpg" alt="Bhoomi Pujan" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">LinkedIn</span><h4>Tinita - Bhoomi Pujan Ceremony</h4></div>
             </article>
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/steelcon-equipment.jpg" data-title="Steelcon - Equipment Dispatch" data-category="LinkedIn Creative">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/steelcon-equipment.jpg" alt="Steelcon Equipment" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">LinkedIn Creative</span>
-                <h3 class="project-title">Steelcon - Equipment Dispatch</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/steelcon-equipment.jpg" data-title="Steelcon - Equipment Dispatch" data-cat="LinkedIn Creative">
+              <div class="media-wrap"><img src="assets/projects/steelcon-equipment.jpg" alt="Equipment Dispatch" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">LinkedIn</span><h4>Steelcon - Equipment Dispatch</h4></div>
             </article>
           </div>
         </div>
 
-        <!-- SUBSECTION: FESTIVAL POSTS -->
-        <div class="portfolio-category">
-          <h3 class="category-heading">Festival, Social Media &amp; Brand Creatives</h3>
-          <div class="portfolio-grid">
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/tejan-birthday.jpg" data-title="Tejan Company - Birthday Post" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/tejan-birthday.jpg" alt="Tejan Company Birthday Post" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Tejan Company - Birthday Post</h3>
-              </div>
+        <!-- FESTIVALS & TEJAN BIRTHDAY -->
+        <div class="category">
+          <h3 class="cat-title">Festival, Corporate &amp; Brand Creatives</h3>
+          <div class="grid">
+            <article class="card" data-type="image" data-src="assets/projects/tejan-birthday.jpg" data-title="Tejan Company - Birthday Post" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/tejan-birthday.jpg" alt="Tejan Birthday" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Culture</span><h4>Tejan Company - Birthday Post</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-01.jpg" data-title="Festival Creative 01" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-01.jpg" alt="Festival Post 1" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 01</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-01.jpg" data-title="Festival Creative 01" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-01.jpg" alt="Festival 1" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 01</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-02.jpg" data-title="Festival Creative 02" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-02.jpg" alt="Festival Post 2" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 02</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-02.jpg" data-title="Festival Creative 02" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-02.jpg" alt="Festival 2" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 02</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-03.jpg" data-title="Festival Creative 03" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-03.jpg" alt="Festival Post 3" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 03</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-03.jpg" data-title="Festival Creative 03" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-03.jpg" alt="Festival 3" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 03</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-04.jpg" data-title="Festival Creative 04" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-04.jpg" alt="Festival Post 4" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 04</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-04.jpg" data-title="Festival Creative 04" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-04.jpg" alt="Festival 4" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 04</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-05.jpg" data-title="Festival Creative 05" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-05.jpg" alt="Festival Post 5" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 05</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-05.jpg" data-title="Festival Creative 05" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-05.jpg" alt="Festival 5" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 05</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-06.jpg" data-title="Festival Creative 06" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-06.jpg" alt="Festival Post 6" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 06</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-06.jpg" data-title="Festival Creative 06" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-06.jpg" alt="Festival 6" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 06</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-07.jpg" data-title="Festival Creative 07" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-07.jpg" alt="Festival Post 7" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 07</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-07.jpg" data-title="Festival Creative 07" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-07.jpg" alt="Festival 7" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 07</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-08.jpg" data-title="Festival Creative 08" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-08.jpg" alt="Festival Post 8" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 08</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-08.jpg" data-title="Festival Creative 08" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-08.jpg" alt="Festival 8" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 08</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-09.jpg" data-title="Festival Creative 09" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-09.jpg" alt="Festival Post 9" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 09</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-09.jpg" data-title="Festival Creative 09" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-09.jpg" alt="Festival 9" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 09</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-10.jpg" data-title="Festival Creative 10" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-10.jpg" alt="Festival Post 10" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 10</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-10.jpg" data-title="Festival Creative 10" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-10.jpg" alt="Festival 10" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 10</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-11.jpg" data-title="Festival Creative 11" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-11.jpg" alt="Festival Post 11" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 11</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-11.jpg" data-title="Festival Creative 11" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-11.jpg" alt="Festival 11" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 11</h4></div>
             </article>
 
-            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-12.jpg" data-title="Festival Creative 12" data-category="Social Media">
-              <div class="media-container hover-zoom">
-                <img src="assets/projects/festival-12.jpg" alt="Festival Post 12" class="portfolio-media" loading="lazy">
-                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
-              </div>
-              <div class="project-meta">
-                <span class="project-category-pill">Social Media</span>
-                <h3 class="project-title">Festival Creative 12</h3>
-              </div>
+            <article class="card" data-type="image" data-src="assets/projects/festival-12.jpg" data-title="Festival Creative 12" data-cat="Social Media">
+              <div class="media-wrap"><img src="assets/projects/festival-12.jpg" alt="Festival 12" class="media-el" loading="lazy"><div class="overlay"><span>🔍 Zoom Fullscreen</span></div></div>
+              <div class="card-meta"><span class="pill">Social</span><h4>Festival Creative 12</h4></div>
             </article>
 
           </div>
@@ -648,132 +474,55 @@
       </div>
     </section>
 
-    <!-- NEW COPYWRITING SECTION (LINKEDIN CAPTIONS) -->
-    <section class="section copywriting-section" id="copywriting">
+    <!-- COPYWRITING SECTION -->
+    <section class="section" id="copywriting">
       <div class="container">
-        <div class="section-label">04 / COPYWRITING</div>
-        <div class="work-header-row">
-          <div>
-            <h2 class="section-title">LinkedIn Captions &amp; Brand Voice</h2>
-            <p class="section-description">
-              Professional social media copy, founder messages, and corporate announcements crafted for industrial and commercial B2B brands.
-            </p>
-          </div>
+        <div class="section-header">
+          <span class="section-num">02 / COPYWRITING</span>
+          <h2 class="section-title">LinkedIn Captions &amp; Brand Voice</h2>
         </div>
-
         <div class="caption-grid">
-        
-          <!-- Caption: Tinita Bhoomi Pujan -->
-          <div class="caption-card">
-            <div class="caption-header">
-              <span class="caption-brand">Tinita Engineering</span>
-              <span class="caption-type">LinkedIn Post (Milestone / Ceremony)</span>
-            </div>
-            <div class="caption-body">
-              <p>A new beginning steeped in tradition and driven by innovation. Today, we proudly performed the Bhoomi Pujan ceremony for our upcoming facility.</p>
-              <p>This milestone represents more than just expansion; it reflects our unwavering commitment to scaling our manufacturing capabilities and delivering world-class engineering solutions to our global clients.</p>
-              <p>Thank you to everyone who has been part of the Tinita journey. The best is yet to come! 🏗️✨</p>
-            </div>
-            <div class="caption-tags">#BhoomiPujan #TinitaEngineering #ManufacturingGrowth #NewBeginnings #MakeInIndia</div>
+          <div class="cap-card">
+            <div class="cap-head"><span>Tinita Engineering</span><span>Milestone / Ceremony</span></div>
+            <p>A new beginning steeped in tradition and driven by innovation. Today, we proudly performed the Bhoomi Pujan ceremony for our upcoming facility.</p>
+            <p>This milestone represents more than just expansion; it reflects our unwavering commitment to scaling our manufacturing capabilities and delivering world-class engineering solutions to our global clients. 🏗️✨</p>
+            <div class="cap-tags">#BhoomiPujan #TinitaEngineering #MakeInIndia</div>
           </div>
-
-          <!-- Caption: Steelcon Equipment -->
-          <div class="caption-card">
-            <div class="caption-header">
-              <span class="caption-brand">Steelcon</span>
-              <span class="caption-type">LinkedIn Post (Product Dispatch)</span>
-            </div>
-            <div class="caption-body">
-              <p>Precision engineering meets massive scale. ⚙️</p>
-              <p>Our team has successfully completed and prepped this heavy-duty equipment for final dispatch. Projects of this magnitude require rigorous quality control, expert fabrication, and a team that refuses to compromise on excellence.</p>
-              <p>Proud of the entire Steelcon floor team for executing this flawlessly. On to the next challenge!</p>
-            </div>
-            <div class="caption-tags">#HeavyEngineering #Steelcon #Manufacturing #Fabrication #IndustrialEquipment</div>
+          <div class="cap-card">
+            <div class="cap-head"><span>Steelcon</span><span>Product Dispatch</span></div>
+            <p>Precision engineering meets massive scale. ⚙️</p>
+            <p>Our team has successfully completed and prepped this heavy-duty equipment for final dispatch. Projects of this magnitude require rigorous quality control, expert fabrication, and a team that refuses to compromise on excellence.</p>
+            <div class="cap-tags">#HeavyEngineering #Steelcon #Manufacturing</div>
           </div>
-
-          <!-- Caption: Tejan Company Birthday -->
-          <div class="caption-card">
-            <div class="caption-header">
-              <span class="caption-brand">Tejan Company</span>
-              <span class="caption-type">Corporate Culture (Birthday Greeting)</span>
-            </div>
-            <div class="caption-body">
-              <p>Great companies are built by great people.</p>
-              <p>Today, the entire Tejan Company family comes together to wish a very Happy Birthday to our esteemed colleague and leader! Your vision, dedication, and positive energy continue to inspire us all every single day.</p>
-              <p>Here’s to another year of health, happiness, and breaking new boundaries together! 🎂🎉</p>
-            </div>
-            <div class="caption-tags">#HappyBirthday #TejanCompany #TeamCulture #WorkFamily #Leadership</div>
+          <div class="cap-card">
+            <div class="cap-head"><span>Tejan Company</span><span>Birthday Greeting</span></div>
+            <p>Great companies are built by great people.</p>
+            <p>Today, the entire Tejan Company family comes together to wish a very Happy Birthday to our esteemed colleague and leader! Your vision, dedication, and positive energy continue to inspire us all every single day. 🎂🎉</p>
+            <div class="cap-tags">#HappyBirthday #TejanCompany #TeamCulture</div>
           </div>
-          
-          <!-- Caption 1: Diwali / General Festival -->
-          <div class="caption-card">
-            <div class="caption-header">
-              <span class="caption-brand">Industrial / Corporate</span>
-              <span class="caption-type">Festival Greeting (Owner's Voice)</span>
-            </div>
-            <div class="caption-body">
-              <p>As we light up our homes and workspaces this Diwali, I am deeply grateful for the incredible team, partners, and clients who drive our success every single day.</p>
-              <p>Engineering excellence is not just about machinery; it is about the dedication of the people behind it. May this festival of lights bring prosperity, health, and new opportunities to you and your families.</p>
-              <p>Wishing everyone a very Happy and Safe Diwali! ✨</p>
-            </div>
-            <div class="caption-tags">#HappyDiwali #EngineeringExcellence #Leadership #Gratitude #FestiveSeason</div>
-          </div>
-
-          <!-- Caption 2: Expo Announcement -->
-          <div class="caption-card">
-            <div class="caption-header">
-              <span class="caption-brand">B2B Manufacturing</span>
-              <span class="caption-type">Expo Announcement (Naftech)</span>
-            </div>
-            <div class="caption-body">
-              <p>Innovation in the industrial sector requires continuous collaboration. We are thrilled to announce that our team will be exhibiting at the upcoming Naftech Expo 2026!</p>
-              <p>Stop by our booth to explore our latest manufacturing solutions, discuss custom engineering capabilities, and see how we are pushing the boundaries of industrial efficiency.</p>
-              <p>Looking forward to connecting with industry leaders and old friends. See you there!</p>
-            </div>
-            <div class="caption-tags">#NaftechExpo2026 #IndustrialEngineering #Manufacturing #B2B #Innovation</div>
-          </div>
-
         </div>
       </div>
     </section>
 
-    <!-- Section: Contact -->
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div class="section-label">05 / CONTACT</div>
-        <div class="contact-grid">
-          <div class="contact-info-col">
-            <h2 class="contact-heading">Let's Connect.</h2>
-            <div class="contact-channels">
-              <div class="channel-row">
-                <span class="channel-label">EMAIL</span>
-                <a href="mailto:vaishnavidwivedi.work@gmail.com" class="channel-value">vaishnavidwivedi.work@gmail.com</a>
-              </div>
-              <div class="channel-row">
-                <span class="channel-label">LINKEDIN</span>
-                <a href="https://www.linkedin.com/in/vaishnavi-dwivedi-3a84a8413" target="_blank" class="channel-value">linkedin.com/in/vaishnavi-dwivedi-3a84a8413 &nearr;</a>
-              </div>
-              <div class="channel-row">
-                <span class="channel-label">GITHUB</span>
-                <a href="https://github.com/vaishnavidwivediwork" target="_blank" class="channel-value">github.com/vaishnavidwivediwork &nearr;</a>
-              </div>
-            </div>
-          </div>
-        </div>
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact-box">
+        <h2>Let's Connect.</h2>
+        <p>Email: <a href="mailto:vaishnavidwivedi.work@gmail.com">vaishnavidwivedi.work@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/vaishnavi-dwivedi-3a84a8413" target="_blank">linkedin.com/in/vaishnavi-dwivedi-3a84a8413 ↗</a></p>
+        <p>GitHub: <a href="https://github.com/vaishnavidwivediwork" target="_blank">github.com/vaishnavidwivediwork ↗</a></p>
       </div>
     </section>
   </main>
 
-  <!-- LIGHTBOX / ZOOM OVERLAY -->
-  <div id="lightbox" class="lightbox">
-    <div class="lightbox-close" id="lightbox-close">&times;</div>
-    <div class="lightbox-content-container">
-      <div id="lightbox-media-wrapper">
-        <!-- Media (img or video) will be injected here via JS -->
-      </div>
-      <div class="lightbox-meta">
-        <span class="lightbox-category" id="lightbox-category">Category</span>
-        <h3 class="lightbox-title" id="lightbox-title">Title</h3>
+  <!-- LIGHTBOX MODAL ZOOM -->
+  <div class="lightbox" id="lightbox">
+    <div class="lb-close" id="lb-close">&times;</div>
+    <div class="lb-content">
+      <div id="lb-media-box"></div>
+      <div class="lb-info">
+        <span id="lb-cat">Category</span>
+        <h3 id="lb-title">Title</h3>
       </div>
     </div>
   </div>
