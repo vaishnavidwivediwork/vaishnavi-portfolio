@@ -4,14 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Vaishnavi Dwivedi — First-year B.Sc. IT student specializing in Cyber Security and Digital Forensics at Vidhyadeep University. Portfolio of creative design, technical foundations, and professional skills.">
-  <meta name="author" content="Vaishnavi Dwivedi">
   <title>Vaishnavi Dwivedi | Technology, Security &amp; Design</title>
 
   <!-- Typography: Editorial Grotesk & Technical Monospace -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,33 +17,27 @@
   <!-- Sticky Top Editorial Navigation -->
   <header class="site-header" id="navbar">
     <div class="nav-container">
-      <a href="#hero" class="nav-brand" aria-label="Vaishnavi Dwivedi Home">
+      <a href="#hero" class="nav-brand">
         <span class="brand-monogram">VD</span>
         <span class="brand-text">VAISHNAVI DWIVEDI</span>
       </a>
 
-      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+      <nav class="nav-menu" id="navMenu">
         <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
         <a href="#work" class="nav-link">Work</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#education" class="nav-link">Education</a>
+        <a href="#copywriting" class="nav-link">Copywriting</a>
         <a href="#resume" class="nav-link">Resume</a>
         <a href="#contact" class="nav-link nav-cta-mobile">Contact</a>
       </nav>
 
       <div class="nav-actions">
         <a href="#contact" class="btn-nav-desktop">Let's Connect &rarr;</a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="navMenu">
-          <span></span>
-          <span></span>
-        </button>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section: Asymmetric Editorial Magazine Layout -->
+    <!-- Hero Section -->
     <section class="hero-section" id="hero">
       <div class="container hero-container">
         <div class="hero-content">
@@ -65,23 +57,19 @@
 
           <div class="hero-standing">
             <span class="standing-label">CURRENT STATUS:</span>
-            <span class="standing-text">First-Year B.Sc. IT &bull; Cyber Security &amp; Digital Forensics &bull; Vidhyadeep University</span>
+            <span class="standing-text">First-Year B.Sc. IT &bull; Cyber Security &amp; Data Forensics</span>
           </div>
 
           <div class="hero-actions">
             <a href="#work" class="btn-primary">Explore My Work &darr;</a>
-            <a href="assets/resume.pdf" class="btn-secondary resume-trigger" download="Vaishnavi_Dwivedi_Resume.pdf">Download Resume &nearr;</a>
+            <a href="assets/resume.pdf" class="btn-secondary" download="resume.pdf">Download Resume &nearr;</a>
           </div>
         </div>
 
         <div class="hero-visual">
           <div class="portrait-frame">
             <div class="portrait-wrapper">
-              <img src="assets/profile.jpg" alt="Vaishnavi Dwivedi Portrait" class="portrait-image" id="profileImage" onerror="this.onerror=null; this.parentElement.classList.add('portrait-fallback');">
-              <div class="portrait-placeholder-fallback">
-                <span class="fallback-monogram">VD</span>
-                <span class="fallback-caption">[ assets/profile.jpg ]</span>
-              </div>
+              <img src="assets/profile.jpg" alt="Vaishnavi Dwivedi" class="portrait-image">
             </div>
             <div class="portrait-tag">
               <span>FIG 01. / PROFILE</span>
@@ -91,414 +79,671 @@
       </div>
     </section>
 
-    <!-- Section 1: About Me -->
-    <section class="section about-section" id="about">
-      <div class="container">
-        <div class="section-label">01 / ABOUT ME</div>
-        
-        <div class="about-grid">
-          <div class="about-headline-col">
-            <h2 class="editorial-statement">
-              Building strong technical foundations while combining analytical inquiry, creative communication, and practical understanding.
-            </h2>
-          </div>
-
-          <div class="about-narrative-col">
-            <p class="narrative-lead">
-              I am a first-year undergraduate student pursuing a Bachelor of Science in Information Technology with a specialization in Cyber Security and Digital Forensics at Vidhyadeep University, Gujarat.
-            </p>
-            <p>
-              My academic interests center on understanding how digital architectures function, how security principles protect information, and how digital evidence is methodically investigated. Alongside my technical studies, I have hands-on experience in graphic design and developing social media creatives, allowing me to present ideas with visual clarity and structured composition.
-            </p>
-            <p>
-              In addition to technical and creative pursuits, my background includes approximately three months of online and offline sales experience. This practical customer-facing work taught me active listening, clear verbal communication, and how to understand practical user and client requirements.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 2: Skills -->
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-label">02 / SKILLS &amp; CAPABILITIES</div>
-        
-        <div class="skills-intro">
-          <h2 class="section-title">Areas of Focus &amp; Active Study</h2>
-          <p class="section-description">
-            A transparent overview separating competencies I actively apply from technical disciplines I am currently learning as a first-year undergraduate.
-          </p>
-        </div>
-
-        <div class="skills-editorial-grid">
-          <!-- Category 1: Creative Skills -->
-          <div class="skill-category">
-            <div class="category-header">
-              <span class="category-index">[CAT_01]</span>
-              <h3 class="category-name">Creative Skills</h3>
-            </div>
-            <ul class="skill-items">
-              <li class="skill-item">
-                <span class="item-name">Graphic Design</span>
-                <span class="item-tag">Applied</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Social Media Creatives</span>
-                <span class="item-tag">Applied</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Visual Design</span>
-                <span class="item-tag">Applied</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Category 2: Professional Skills -->
-          <div class="skill-category">
-            <div class="category-header">
-              <span class="category-index">[CAT_02]</span>
-              <h3 class="category-name">Professional Skills</h3>
-            </div>
-            <ul class="skill-items">
-              <li class="skill-item">
-                <span class="item-name">Communication</span>
-                <span class="item-tag">Practical</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Online Sales</span>
-                <span class="item-tag">Practical</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Offline Sales</span>
-                <span class="item-tag">Practical</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Customer Interaction</span>
-                <span class="item-tag">Practical</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Category 3: Technical Skills -->
-          <div class="skill-category">
-            <div class="category-header">
-              <span class="category-index">[CAT_03]</span>
-              <h3 class="category-name">Technical Skills</h3>
-            </div>
-            <ul class="skill-items">
-              <li class="skill-item">
-                <span class="item-name">C Programming</span>
-                <span class="item-tag">Academic</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Operating Systems</span>
-                <span class="item-tag">Academic</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Linux Fundamentals</span>
-                <span class="item-tag">Academic</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Cybersecurity Fundamentals</span>
-                <span class="item-tag">Academic</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Digital Forensics Fundamentals</span>
-                <span class="item-tag">Academic</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Category 4: Currently Learning -->
-          <div class="skill-category active-learning-category">
-            <div class="category-header">
-              <span class="category-index">[CAT_04]</span>
-              <h3 class="category-name">Currently Learning</h3>
-            </div>
-            <ul class="skill-items">
-              <li class="skill-item">
-                <span class="item-name">Python</span>
-                <span class="item-tag learning-tag">In Progress</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Networking</span>
-                <span class="item-tag learning-tag">In Progress</span>
-              </li>
-              <li class="skill-item">
-                <span class="item-name">Cybersecurity Concepts</span>
-                <span class="item-tag learning-tag">In Progress</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 3: Selected Work / Portfolio Gallery -->
+    <!-- EXPANDED MEDIA GALLERY SECTION -->
     <section class="section work-section" id="work">
       <div class="container">
         <div class="section-label">03 / SELECTED WORK</div>
-
         <div class="work-header-row">
           <div>
-            <h2 class="section-title">Portfolio Gallery</h2>
+            <h2 class="section-title">Visual Portfolio</h2>
             <p class="section-description">
-              A curated selection of creative design assets, visual explorations, and foundational academic technical exercises.
+              A comprehensive showcase of motion concepts, industrial retouching, editorial covers, B2B campaigns, and social media creatives. Click any image or video to expand it.
             </p>
           </div>
+        </div>
 
-          <!-- Category Filter Bar -->
-          <div class="filter-bar" role="tablist" aria-label="Portfolio Category Filter">
-            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter-btn" data-filter="graphic-design" role="tab" aria-selected="false">Graphic Design</button>
-            <button class="filter-btn" data-filter="social-media" role="tab" aria-selected="false">Social Media</button>
-            <button class="filter-btn" data-filter="branding" role="tab" aria-selected="false">Branding</button>
-            <button class="filter-btn" data-filter="technical" role="tab" aria-selected="false">Technical</button>
-            <button class="filter-btn" data-filter="other" role="tab" aria-selected="false">Other</button>
+        <!-- SUBSECTION: VIDEOS & ADS -->
+        <div class="portfolio-category">
+          <h3 class="category-heading">Motion Concepts &amp; YouTube Ads</h3>
+          <div class="portfolio-grid">
+            <article class="project-item" data-media-type="video" data-media-src="assets/projects/perfume-botanical.mp4" data-title="Bayolle Parfum - Botanical Splash" data-category="Video Concept">
+              <div class="media-container hover-zoom">
+                <video autoplay loop muted playsinline class="portfolio-media">
+                  <source src="assets/projects/perfume-botanical.mp4" type="video/mp4">
+                </video>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Video Concept</span>
+                <h3 class="project-title">Bayolle Parfum - Botanical Splash</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="video" data-media-src="assets/projects/yt-video-01.mp4" data-title="YouTube Creative - Project 01" data-category="YouTube Content">
+              <div class="media-container hover-zoom">
+                <video autoplay loop muted playsinline class="portfolio-media">
+                  <source src="assets/projects/yt-video-01.mp4" type="video/mp4">
+                </video>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">YouTube Content</span>
+                <h3 class="project-title">YouTube Creative - Project 01</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="video" data-media-src="assets/projects/yt-video-02.mp4" data-title="YouTube Creative - Project 02" data-category="YouTube Content">
+              <div class="media-container hover-zoom">
+                <video autoplay loop muted playsinline class="portfolio-media">
+                  <source src="assets/projects/yt-video-02.mp4" type="video/mp4">
+                </video>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">YouTube Content</span>
+                <h3 class="project-title">YouTube Creative - Project 02</h3>
+              </div>
+            </article>
+            
+            <article class="project-item" data-media-type="video" data-media-src="assets/projects/festival-video.mp4" data-title="Festival Celebration Video" data-category="Motion Graphics">
+              <div class="media-container hover-zoom">
+                <video autoplay loop muted playsinline class="portfolio-media">
+                  <source src="assets/projects/festival-video.mp4" type="video/mp4">
+                </video>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Motion Graphics</span>
+                <h3 class="project-title">Festival Celebration Video</h3>
+              </div>
+            </article>
           </div>
         </div>
 
-        <div class="portfolio-grid" id="portfolioGrid">
-          <!-- Project 01: Graphic Design -->
-          <article class="project-item" data-category="graphic-design">
-            <div class="project-media-frame">
-              <img src="assets/projects/project-01.jpg" alt="Graphic Design Study — Editorial Layout Placeholder" class="project-image" onerror="this.onerror=null; this.parentElement.classList.add('media-fallback');">
-              <div class="media-fallback-display">
-                <span class="fallback-index">PROJ / 01</span>
-                <span class="fallback-path">assets/projects/project-01.jpg</span>
-              </div>
-              <button class="expand-lightbox-btn" data-title="Editorial Layout Study (Placeholder)" data-category="Graphic Design" data-src="assets/projects/project-01.jpg" data-desc="Demonstration placeholder showcasing typographic contrast, negative space distribution, and structured grid alignment for digital publications." aria-label="Expand image preview for Editorial Layout Study">
-                [+] Expand View
-              </button>
-            </div>
-            <div class="project-meta">
-              <span class="project-category-pill">Graphic Design</span>
-              <h3 class="project-title">Editorial Layout Study</h3>
-              <p class="project-desc">Illustrative demonstration placeholder exploring typographic contrast, negative space distribution, and structured grid alignment.</p>
-            </div>
-          </article>
+        <!-- SUBSECTION: INDUSTRIAL RETOUCHING (BEFORE & AFTER) -->
+        <div class="portfolio-category">
+          <h3 class="category-heading">Industrial Retouching &amp; Clean-ups (Before &amp; After)</h3>
+          <div class="portfolio-grid">
 
-          <!-- Project 02: Social Media Creatives -->
-          <article class="project-item" data-category="social-media">
-            <div class="project-media-frame">
-              <img src="assets/projects/project-02.jpg" alt="Social Media Creative Formats Placeholder" class="project-image" onerror="this.onerror=null; this.parentElement.classList.add('media-fallback');">
-              <div class="media-fallback-display">
-                <span class="fallback-index">PROJ / 02</span>
-                <span class="fallback-path">assets/projects/project-02.jpg</span>
-              </div>
-              <button class="expand-lightbox-btn" data-title="Social Media Creative Formats (Placeholder)" data-category="Social Media Creatives" data-src="assets/projects/project-02.jpg" data-desc="Demonstration placeholder representing promotional social media creative compositions designed for cross-platform engagement." aria-label="Expand image preview for Social Media Creative Formats">
-                [+] Expand View
-              </button>
-            </div>
-            <div class="project-meta">
-              <span class="project-category-pill">Social Media Creatives</span>
-              <h3 class="project-title">Social Media Creative Formats</h3>
-              <p class="project-desc">Illustrative demonstration placeholder representing promotional creative layouts focused on strong focal composition and type hierarchy.</p>
-            </div>
-          </article>
-
-          <!-- Project 03: Branding & Visual Design -->
-          <article class="project-item" data-category="branding">
-            <div class="project-media-frame">
-              <img src="assets/projects/project-03.jpg" alt="Minimal Brand Identity System Placeholder" class="project-image" onerror="this.onerror=null; this.parentElement.classList.add('media-fallback');">
-              <div class="media-fallback-display">
-                <span class="fallback-index">PROJ / 03</span>
-                <span class="fallback-path">assets/projects/project-03.jpg</span>
-              </div>
-              <button class="expand-lightbox-btn" data-title="Minimal Brand Identity Concept (Placeholder)" data-category="Branding & Visual Design" data-src="assets/projects/project-03.jpg" data-desc="Demonstration placeholder showcasing a monochrome identity concept exploring clean logotype development and stationery grid systems." aria-label="Expand image preview for Minimal Brand Identity Concept">
-                [+] Expand View
-              </button>
-            </div>
-            <div class="project-meta">
-              <span class="project-category-pill">Branding &amp; Visual Design</span>
-              <h3 class="project-title">Minimal Brand Identity Concept</h3>
-              <p class="project-desc">Illustrative demonstration placeholder modeling a conceptual identity system utilizing strict geometric ratios and monochromatic typography.</p>
-            </div>
-          </article>
-
-          <!-- Project 04: Technical Projects -->
-          <article class="project-item" data-category="technical">
-            <div class="project-media-frame technical-frame">
-              <div class="terminal-mockup">
-                <div class="terminal-header">
-                  <span class="terminal-dot"></span>
-                  <span class="terminal-title">c_programming_lab.c</span>
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-01.jpg" data-after-src="assets/projects/retouch-after-01.jpg" data-title="Tinita / Steelcon Retouch 01" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-01.jpg" alt="Before 1" class="portfolio-media retouch-media" loading="lazy">
                 </div>
-                <div class="terminal-body">
-                  <code>
-                    <span class="code-comment">/* Illustrative Academic Example: Memory &amp; Pointers */</span><br>
-                    #include &lt;stdio.h&gt;<br>
-                    #include &lt;stdlib.h&gt;<br>
-                    int main(void) {<br>
-                    &nbsp;&nbsp;int *buffer = malloc(sizeof(int) * 8);<br>
-                    &nbsp;&nbsp;printf("Status: Allocated at %p
-", (void*)buffer);<br>
-                    &nbsp;&nbsp;free(buffer);<br>
-                    &nbsp;&nbsp;return 0;<br>
-                    }
-                  </code>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-01.jpg" alt="After 1" class="portfolio-media retouch-media" loading="lazy">
                 </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
               </div>
-              <button class="expand-lightbox-btn" data-title="C Programming &amp; Systems Lab (Illustrative Sample)" data-category="Technical Projects" data-terminal="true" data-desc="An illustrative academic exercise sample showing foundational C programming syntax, pointer handling, and memory allocation." aria-label="Expand view for C Programming & Systems Lab">
-                [+] Expand View
-              </button>
-            </div>
-            <div class="project-meta">
-              <span class="project-category-pill">Technical Projects</span>
-              <h3 class="project-title">C Programming &amp; Systems Lab</h3>
-              <p class="project-desc">An illustrative academic example modeling foundational coursework exercises in structured code, pointer arithmetic, and basic memory management.</p>
-            </div>
-          </article>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 01</h3>
+              </div>
+            </article>
 
-          <!-- Project 05: Other Creative Work -->
-          <article class="project-item" data-category="other">
-            <div class="project-media-frame">
-              <div class="editorial-abstract-card">
-                <span class="abstract-caption">EDITORIAL POSTER SERIES</span>
-                <span class="abstract-sub">MONOCHROME &bull; 2026</span>
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-02.jpg" data-after-src="assets/projects/retouch-after-02.jpg" data-title="Tinita / Steelcon Retouch 02" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-02.jpg" alt="Before 2" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-02.jpg" alt="After 2" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
               </div>
-              <button class="expand-lightbox-btn" data-title="Editorial Typography Poster Series (Placeholder)" data-category="Other Creative Work" data-abstract="true" data-desc="Illustrative demonstration placeholder representing an experimental typography poster series exploring asymmetric margin rhythms and negative space." aria-label="Expand view for Editorial Typography Poster Series">
-                [+] Expand View
-              </button>
-            </div>
-            <div class="project-meta">
-              <span class="project-category-pill">Other Creative Work</span>
-              <h3 class="project-title">Typography Poster Series</h3>
-              <p class="project-desc">Demonstration concept placeholder examining how scale contrast, intentional line length, and whitespace influence reading rhythm.</p>
-            </div>
-          </article>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 02</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-03.jpg" data-after-src="assets/projects/retouch-after-03.jpg" data-title="Tinita / Steelcon Retouch 03" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-03.jpg" alt="Before 3" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-03.jpg" alt="After 3" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 03</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-04.jpg" data-after-src="assets/projects/retouch-after-04.jpg" data-title="Tinita / Steelcon Retouch 04" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-04.jpg" alt="Before 4" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-04.jpg" alt="After 4" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 04</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-05.jpg" data-after-src="assets/projects/retouch-after-05.jpg" data-title="Tinita / Steelcon Retouch 05" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-05.jpg" alt="Before 5" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-05.jpg" alt="After 5" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 05</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-06.jpg" data-after-src="assets/projects/retouch-after-06.jpg" data-title="Tinita / Steelcon Retouch 06" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-06.jpg" alt="Before 6" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-06.jpg" alt="After 6" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 06</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-07.jpg" data-after-src="assets/projects/retouch-after-07.jpg" data-title="Tinita / Steelcon Retouch 07" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-07.jpg" alt="Before 7" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-07.jpg" alt="After 7" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 07</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-08.jpg" data-after-src="assets/projects/retouch-after-08.jpg" data-title="Tinita / Steelcon Retouch 08" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-08.jpg" alt="Before 8" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-08.jpg" alt="After 8" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 08</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-09.jpg" data-after-src="assets/projects/retouch-after-09.jpg" data-title="Tinita / Steelcon Retouch 09" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-09.jpg" alt="Before 9" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-09.jpg" alt="After 9" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 09</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="compare" data-before-src="assets/projects/retouch-before-10.jpg" data-after-src="assets/projects/retouch-after-10.jpg" data-title="Tinita / Steelcon Retouch 10" data-category="Photo Clean-up">
+              <div class="media-container hover-zoom" style="display: flex; gap: 10px;">
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">BEFORE</span>
+                  <img src="assets/projects/retouch-before-10.jpg" alt="Before 10" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div style="width: 50%;">
+                  <span style="font-size: 0.7rem; color: #8892b0; letter-spacing: 1px; display:block; margin-bottom:5px;">AFTER</span>
+                  <img src="assets/projects/retouch-after-10.jpg" alt="After 10" class="portfolio-media retouch-media" loading="lazy">
+                </div>
+                <div class="hover-overlay"><span class="zoom-icon">➕ Compare Fullscreen</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Photo Clean-up</span>
+                <h3 class="project-title">Tinita / Steelcon Retouch 10</h3>
+              </div>
+            </article>
+
+          </div>
         </div>
+
+        <!-- SUBSECTION: SUBHASRI PIGMENTS COVERS -->
+        <div class="portfolio-category">
+          <h3 class="category-heading">Editorial &amp; Print Design</h3>
+          <div class="portfolio-grid">
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-front-cover.jpg" data-title="Subhasri Pigments - Front Cover" data-category="Book Cover Design">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/subhasri-front-cover.jpg" alt="Subhasri Front Cover" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Book Cover Design</span>
+                <h3 class="project-title">Subhasri Pigments - Front Cover</h3>
+              </div>
+            </article>
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-back-01.jpg" data-title="Subhasri Pigments - Back Cover 1" data-category="Book Cover Design">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/subhasri-back-01.jpg" alt="Subhasri Back Cover 1" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Book Cover Design</span>
+                <h3 class="project-title">Subhasri Pigments - Back Cover 1</h3>
+              </div>
+            </article>
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-back-02.jpg" data-title="Subhasri Pigments - Back Cover 2" data-category="Book Cover Design">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/subhasri-back-02.jpg" alt="Subhasri Back Cover 2" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Book Cover Design</span>
+                <h3 class="project-title">Subhasri Pigments - Back Cover 2</h3>
+              </div>
+            </article>
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/subhasri-back-03.jpg" data-title="Subhasri Pigments - Back Cover 3" data-category="Book Cover Design">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/subhasri-back-03.jpg" alt="Subhasri Back Cover 3" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Book Cover Design</span>
+                <h3 class="project-title">Subhasri Pigments - Back Cover 3</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+        
+        <!-- SUBSECTION: E-INCARNATION CAMPAIGNS -->
+        <div class="portfolio-category">
+          <h3 class="category-heading">E-Incarnation Campaigns</h3>
+          <div class="portfolio-grid">
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-01.jpg" data-title="E-Incarnation Creative 01" data-category="Social Media Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/e-incarnation-01.jpg" alt="E-Incarnation Post 1" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media Campaign</span>
+                <h3 class="project-title">E-Incarnation Creative 01</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-02.jpg" data-title="E-Incarnation Creative 02" data-category="Social Media Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/e-incarnation-02.jpg" alt="E-Incarnation Post 2" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media Campaign</span>
+                <h3 class="project-title">E-Incarnation Creative 02</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-03.jpg" data-title="E-Incarnation Creative 03" data-category="Social Media Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/e-incarnation-03.jpg" alt="E-Incarnation Post 3" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media Campaign</span>
+                <h3 class="project-title">E-Incarnation Creative 03</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-04.jpg" data-title="E-Incarnation Creative 04" data-category="Social Media Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/e-incarnation-04.jpg" alt="E-Incarnation Post 4" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media Campaign</span>
+                <h3 class="project-title">E-Incarnation Creative 04</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/e-incarnation-05.jpg" data-title="E-Incarnation Creative 05" data-category="Social Media Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/e-incarnation-05.jpg" alt="E-Incarnation Post 5" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media Campaign</span>
+                <h3 class="project-title">E-Incarnation Creative 05</h3>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- SUBSECTION: EXPO & B2B CAMPAIGNS -->
+        <div class="portfolio-category">
+          <h3 class="category-heading">B2B Campaigns &amp; LinkedIn Creatives</h3>
+          <div class="portfolio-grid">
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/expo-naftech.jpg" data-title="Naftech Expo Promotion" data-category="Expo Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/expo-naftech.jpg" alt="Naftech Expo Post" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Expo Campaign</span>
+                <h3 class="project-title">Naftech Expo Promotion</h3>
+              </div>
+            </article>
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/steelcon-export.jpg" data-title="Steelcon - Export Milestone" data-category="B2B Campaign">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/steelcon-export.jpg" alt="Steelcon Export Milestone" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">B2B Campaign</span>
+                <h3 class="project-title">Steelcon - Export Milestone</h3>
+              </div>
+            </article>
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/tinita-bhoomipujan.jpg" data-title="Tinita - Bhoomi Pujan Ceremony" data-category="LinkedIn Creative">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/tinita-bhoomipujan.jpg" alt="Tinita Bhoomi Pujan" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">LinkedIn Creative</span>
+                <h3 class="project-title">Tinita - Bhoomi Pujan Ceremony</h3>
+              </div>
+            </article>
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/steelcon-equipment.jpg" data-title="Steelcon - Equipment Dispatch" data-category="LinkedIn Creative">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/steelcon-equipment.jpg" alt="Steelcon Equipment" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">LinkedIn Creative</span>
+                <h3 class="project-title">Steelcon - Equipment Dispatch</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBSECTION: FESTIVAL POSTS -->
+        <div class="portfolio-category">
+          <h3 class="category-heading">Festival, Social Media &amp; Brand Creatives</h3>
+          <div class="portfolio-grid">
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/tejan-birthday.jpg" data-title="Tejan Company - Birthday Post" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/tejan-birthday.jpg" alt="Tejan Company Birthday Post" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Tejan Company - Birthday Post</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-01.jpg" data-title="Festival Creative 01" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-01.jpg" alt="Festival Post 1" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 01</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-02.jpg" data-title="Festival Creative 02" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-02.jpg" alt="Festival Post 2" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 02</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-03.jpg" data-title="Festival Creative 03" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-03.jpg" alt="Festival Post 3" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 03</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-04.jpg" data-title="Festival Creative 04" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-04.jpg" alt="Festival Post 4" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 04</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-05.jpg" data-title="Festival Creative 05" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-05.jpg" alt="Festival Post 5" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 05</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-06.jpg" data-title="Festival Creative 06" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-06.jpg" alt="Festival Post 6" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 06</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-07.jpg" data-title="Festival Creative 07" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-07.jpg" alt="Festival Post 7" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 07</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-08.jpg" data-title="Festival Creative 08" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-08.jpg" alt="Festival Post 8" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 08</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-09.jpg" data-title="Festival Creative 09" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-09.jpg" alt="Festival Post 9" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 09</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-10.jpg" data-title="Festival Creative 10" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-10.jpg" alt="Festival Post 10" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 10</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-11.jpg" data-title="Festival Creative 11" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-11.jpg" alt="Festival Post 11" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 11</h3>
+              </div>
+            </article>
+
+            <article class="project-item" data-media-type="image" data-media-src="assets/projects/festival-12.jpg" data-title="Festival Creative 12" data-category="Social Media">
+              <div class="media-container hover-zoom">
+                <img src="assets/projects/festival-12.jpg" alt="Festival Post 12" class="portfolio-media" loading="lazy">
+                <div class="hover-overlay"><span class="zoom-icon">➕ Expand</span></div>
+              </div>
+              <div class="project-meta">
+                <span class="project-category-pill">Social Media</span>
+                <h3 class="project-title">Festival Creative 12</h3>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <!-- Section 4: Experience -->
-    <section class="section experience-section" id="experience">
+    <!-- NEW COPYWRITING SECTION (LINKEDIN CAPTIONS) -->
+    <section class="section copywriting-section" id="copywriting">
       <div class="container">
-        <div class="section-label">04 / EXPERIENCE</div>
-
-        <div class="experience-layout">
-          <div class="experience-header-col">
-            <h2 class="section-title">Commercial &amp; Practical Experience</h2>
+        <div class="section-label">04 / COPYWRITING</div>
+        <div class="work-header-row">
+          <div>
+            <h2 class="section-title">LinkedIn Captions &amp; Brand Voice</h2>
             <p class="section-description">
-              Real-world engagement developing customer-facing skills and practical communication.
+              Professional social media copy, founder messages, and corporate announcements crafted for industrial and commercial B2B brands.
             </p>
           </div>
+        </div>
 
-          <div class="experience-detail-col">
-            <div class="experience-block">
-              <div class="exp-title-row">
-                <div>
-                  <h3 class="exp-role">Sales Associate</h3>
-                  <div class="exp-context">Online and Offline Sales</div>
-                </div>
-                <div class="exp-period">~3 Months Experience</div>
-              </div>
-
-              <div class="exp-responsibilities">
-                <div class="resp-item">
-                  <span class="resp-bullet">&bull;</span>
-                  <div>
-                    <strong>Customer Interaction:</strong> Engaged directly with clients across physical and digital settings to understand their inquiries and present solutions clearly.
-                  </div>
-                </div>
-                <div class="resp-item">
-                  <span class="resp-bullet">&bull;</span>
-                  <div>
-                    <strong>Sales Support &amp; Coordination:</strong> Supported day-to-day sales conversations, product explanations, and assisted customers throughout the purchase process.
-                  </div>
-                </div>
-                <div class="resp-item">
-                  <span class="resp-bullet">&bull;</span>
-                  <div>
-                    <strong>Communication:</strong> Developed disciplined verbal and written communication techniques, practicing clarity, attentive listening, and structured presentation.
-                  </div>
-                </div>
-                <div class="resp-item">
-                  <span class="resp-bullet">&bull;</span>
-                  <div>
-                    <strong>Customer Assistance:</strong> Handled questions, provided product details, and ensured a positive, respectful customer experience throughout interactions.
-                  </div>
-                </div>
-              </div>
+        <div class="caption-grid">
+        
+          <!-- Caption: Tinita Bhoomi Pujan -->
+          <div class="caption-card">
+            <div class="caption-header">
+              <span class="caption-brand">Tinita Engineering</span>
+              <span class="caption-type">LinkedIn Post (Milestone / Ceremony)</span>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 5: Education -->
-    <section class="section education-section" id="education">
-      <div class="container">
-        <div class="section-label">05 / EDUCATION</div>
-
-        <div class="education-layout">
-          <div class="education-summary-col">
-            <h2 class="section-title">Academic Foundation</h2>
-            <p class="section-description">
-              Formal undergraduate degree program in information technology, security, and digital investigation.
-            </p>
-          </div>
-
-          <div class="education-detail-col">
-            <div class="education-entry">
-              <div class="edu-top-line">
-                <span class="edu-badge">DEGREE IN PROGRESS</span>
-                <span class="edu-timeline">2026 &mdash; 2030 (Expected)</span>
-              </div>
-
-              <h3 class="edu-degree">Bachelor of Science in Information Technology (B.Sc. IT)</h3>
-              <div class="edu-specialization">Specialization: Cyber Security and Digital Forensics</div>
-              <div class="edu-institution">Vidhyadeep University, Gujarat, India</div>
-
-              <div class="edu-body">
-                <p>
-                  Current Academic Status: <strong>First-Year Undergraduate Student</strong>
-                </p>
-                <p>
-                  Program curriculum introduces computer fundamentals, structured programming languages, operating systems architectures, networking essentials, and foundational frameworks of cybersecurity and digital forensics.
-                </p>
-              </div>
+            <div class="caption-body">
+              <p>A new beginning steeped in tradition and driven by innovation. Today, we proudly performed the Bhoomi Pujan ceremony for our upcoming facility.</p>
+              <p>This milestone represents more than just expansion; it reflects our unwavering commitment to scaling our manufacturing capabilities and delivering world-class engineering solutions to our global clients.</p>
+              <p>Thank you to everyone who has been part of the Tinita journey. The best is yet to come! 🏗️✨</p>
             </div>
+            <div class="caption-tags">#BhoomiPujan #TinitaEngineering #ManufacturingGrowth #NewBeginnings #MakeInIndia</div>
           </div>
+
+          <!-- Caption: Steelcon Equipment -->
+          <div class="caption-card">
+            <div class="caption-header">
+              <span class="caption-brand">Steelcon</span>
+              <span class="caption-type">LinkedIn Post (Product Dispatch)</span>
+            </div>
+            <div class="caption-body">
+              <p>Precision engineering meets massive scale. ⚙️</p>
+              <p>Our team has successfully completed and prepped this heavy-duty equipment for final dispatch. Projects of this magnitude require rigorous quality control, expert fabrication, and a team that refuses to compromise on excellence.</p>
+              <p>Proud of the entire Steelcon floor team for executing this flawlessly. On to the next challenge!</p>
+            </div>
+            <div class="caption-tags">#HeavyEngineering #Steelcon #Manufacturing #Fabrication #IndustrialEquipment</div>
+          </div>
+
+          <!-- Caption: Tejan Company Birthday -->
+          <div class="caption-card">
+            <div class="caption-header">
+              <span class="caption-brand">Tejan Company</span>
+              <span class="caption-type">Corporate Culture (Birthday Greeting)</span>
+            </div>
+            <div class="caption-body">
+              <p>Great companies are built by great people.</p>
+              <p>Today, the entire Tejan Company family comes together to wish a very Happy Birthday to our esteemed colleague and leader! Your vision, dedication, and positive energy continue to inspire us all every single day.</p>
+              <p>Here’s to another year of health, happiness, and breaking new boundaries together! 🎂🎉</p>
+            </div>
+            <div class="caption-tags">#HappyBirthday #TejanCompany #TeamCulture #WorkFamily #Leadership</div>
+          </div>
+          
+          <!-- Caption 1: Diwali / General Festival -->
+          <div class="caption-card">
+            <div class="caption-header">
+              <span class="caption-brand">Industrial / Corporate</span>
+              <span class="caption-type">Festival Greeting (Owner's Voice)</span>
+            </div>
+            <div class="caption-body">
+              <p>As we light up our homes and workspaces this Diwali, I am deeply grateful for the incredible team, partners, and clients who drive our success every single day.</p>
+              <p>Engineering excellence is not just about machinery; it is about the dedication of the people behind it. May this festival of lights bring prosperity, health, and new opportunities to you and your families.</p>
+              <p>Wishing everyone a very Happy and Safe Diwali! ✨</p>
+            </div>
+            <div class="caption-tags">#HappyDiwali #EngineeringExcellence #Leadership #Gratitude #FestiveSeason</div>
+          </div>
+
+          <!-- Caption 2: Expo Announcement -->
+          <div class="caption-card">
+            <div class="caption-header">
+              <span class="caption-brand">B2B Manufacturing</span>
+              <span class="caption-type">Expo Announcement (Naftech)</span>
+            </div>
+            <div class="caption-body">
+              <p>Innovation in the industrial sector requires continuous collaboration. We are thrilled to announce that our team will be exhibiting at the upcoming Naftech Expo 2026!</p>
+              <p>Stop by our booth to explore our latest manufacturing solutions, discuss custom engineering capabilities, and see how we are pushing the boundaries of industrial efficiency.</p>
+              <p>Looking forward to connecting with industry leaders and old friends. See you there!</p>
+            </div>
+            <div class="caption-tags">#NaftechExpo2026 #IndustrialEngineering #Manufacturing #B2B #Innovation</div>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <!-- Section 6: Resume -->
-    <section class="section resume-section" id="resume">
-      <div class="container">
-        <div class="section-label">06 / CURRICULUM VITAE</div>
-
-        <div class="resume-banner">
-          <div class="resume-text">
-            <h2 class="resume-title">Curriculum Vitae</h2>
-            <p class="resume-desc">
-              A comprehensive document detailing my academic profile, active technical studies, creative skills, and commercial sales background.
-            </p>
-          </div>
-
-          <div class="resume-cta-wrap">
-            <a href="assets/resume.pdf" class="btn-primary resume-trigger" download="Vaishnavi_Dwivedi_Resume.pdf" id="resumeDownloadBtn">
-              Download Resume (PDF) &darr;
-            </a>
-            <span class="file-path-note">Expected path: assets/resume.pdf</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 7: Contact -->
+    <!-- Section: Contact -->
     <section class="section contact-section" id="contact">
       <div class="container">
-        <div class="section-label">07 / CONTACT</div>
-
+        <div class="section-label">05 / CONTACT</div>
         <div class="contact-grid">
           <div class="contact-info-col">
             <h2 class="contact-heading">Let's Connect.</h2>
-            <p class="contact-intro">
-              I am open to discussions regarding academic projects, cybersecurity internships, creative design collaborations, or professional networking. Feel free to reach out directly through any of the channels below.
-            </p>
-
             <div class="contact-channels">
               <div class="channel-row">
                 <span class="channel-label">EMAIL</span>
@@ -506,51 +751,12 @@
               </div>
               <div class="channel-row">
                 <span class="channel-label">LINKEDIN</span>
-                <a href="https://www.linkedin.com/in/vaishnavi-dwivedi-3a84a8413" target="_blank" rel="noopener noreferrer" class="channel-value">linkedin.com/in/vaishnavi-dwivedi-3a84a8413 &nearr;</a>
+                <a href="https://www.linkedin.com/in/vaishnavi-dwivedi-3a84a8413" target="_blank" class="channel-value">linkedin.com/in/vaishnavi-dwivedi-3a84a8413 &nearr;</a>
               </div>
               <div class="channel-row">
                 <span class="channel-label">GITHUB</span>
-                <a href="https://github.com/vaishnavidwivediwork" target="_blank" rel="noopener noreferrer" class="channel-value">github.com/vaishnavidwivediwork &nearr;</a>
+                <a href="https://github.com/vaishnavidwivediwork" target="_blank" class="channel-value">github.com/vaishnavidwivediwork &nearr;</a>
               </div>
-              <div class="channel-row">
-                <span class="channel-label">LOCATION</span>
-                <span class="channel-static">Ankleshwar, Gujarat, India</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-form-col">
-            <div class="form-wrapper">
-              <div class="form-title-bar">
-                <span>DIRECT MESSAGE FORM</span>
-                <span class="form-sub-note">[Generates Mailto Draft]</span>
-              </div>
-
-              <form id="contactForm" class="contact-form" novalidate>
-                <div class="form-field">
-                  <label for="senderName">Your Name</label>
-                  <input type="text" id="senderName" name="name" placeholder="First &amp; Last Name" required autocomplete="name">
-                </div>
-
-                <div class="form-field">
-                  <label for="senderEmail">Email Address</label>
-                  <input type="email" id="senderEmail" name="email" placeholder="name@example.com" required autocomplete="email">
-                </div>
-
-                <div class="form-field">
-                  <label for="messageSubject">Subject</label>
-                  <input type="text" id="messageSubject" name="subject" placeholder="Collaboration / Inquiry" required>
-                </div>
-
-                <div class="form-field">
-                  <label for="messageBody">Message</label>
-                  <textarea id="messageBody" name="message" rows="5" placeholder="Write your message here..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn-primary form-submit-btn">
-                  Prepare Email Draft &rarr;
-                </button>
-              </form>
             </div>
           </div>
         </div>
@@ -558,83 +764,20 @@
     </section>
   </main>
 
-  <!-- Section 8: Editorial Footer -->
-  <footer class="site-footer">
-    <div class="container footer-container">
-      <div class="footer-top-row">
-        <div class="footer-brand">
-          <span class="footer-logo">VAISHNAVI DWIVEDI</span>
-          <p class="footer-bio">Technology Student &bull; Cyber Security &amp; Digital Forensics &bull; Creative Design</p>
-        </div>
-
-        <nav class="footer-nav" aria-label="Footer Navigation">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#resume">Resume</a>
-          <a href="#contact">Contact</a>
-        </nav>
+  <!-- LIGHTBOX / ZOOM OVERLAY -->
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-close" id="lightbox-close">&times;</div>
+    <div class="lightbox-content-container">
+      <div id="lightbox-media-wrapper">
+        <!-- Media (img or video) will be injected here via JS -->
       </div>
-
-      <div class="footer-bottom-row">
-        <div class="footer-external-links">
-          <a href="https://www.linkedin.com/in/vaishnavi-dwivedi-3a84a8413" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-          <a href="https://github.com/vaishnavidwivediwork" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-          <a href="mailto:vaishnavidwivedi.work@gmail.com">Email &nearr;</a>
-        </div>
-
-        <div class="footer-copyright">
-          <span>&copy; <span id="copyrightYear">2026</span> VAISHNAVI DWIVEDI. STRICT MONOCHROME EDITION.</span>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Reusable Fullscreen Image Lightbox Modal -->
-  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Project Preview Lightbox">
-    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
-    <div class="lightbox-dialog">
-      <div class="lightbox-header">
-        <div class="lightbox-meta">
-          <span class="lightbox-category" id="lightboxCategory">CATEGORY</span>
-          <span class="lightbox-divider">/</span>
-          <span class="lightbox-title" id="lightboxTitle">Project Title</span>
-        </div>
-        <button class="lightbox-close" id="lightboxCloseBtn" aria-label="Close Lightbox Preview">[ESC] Close &times;</button>
-      </div>
-
-      <div class="lightbox-body" id="lightboxBody">
-        <img src="" alt="" class="lightbox-image" id="lightboxImage">
-        <div class="lightbox-content-custom" id="lightboxCustomContent"></div>
-      </div>
-
-      <div class="lightbox-footer">
-        <p class="lightbox-desc" id="lightboxDesc">Detailed project description goes here.</p>
+      <div class="lightbox-meta">
+        <span class="lightbox-category" id="lightbox-category">Category</span>
+        <h3 class="lightbox-title" id="lightbox-title">Title</h3>
       </div>
     </div>
   </div>
 
-  <!-- Reusable Pure Black & White System Notification Modal -->
-  <div class="system-modal" id="systemModal" role="alertdialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalHeading" aria-describedby="modalBody">
-    <div class="system-modal-backdrop" id="systemModalBackdrop"></div>
-    <div class="system-modal-card">
-      <div class="modal-header-strip">
-        <span class="modal-indicator">[SYSTEM NOTICE]</span>
-        <button class="modal-close-trigger" id="modalCloseBtn" aria-label="Close notification">&times;</button>
-      </div>
-      <div class="modal-content-area">
-        <h3 class="modal-heading" id="modalHeading">Notification</h3>
-        <p class="modal-body" id="modalBody">Notification details will appear here.</p>
-      </div>
-      <div class="modal-footer-area">
-        <button class="btn-primary modal-action-btn" id="modalDismissBtn">Acknowledge</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Vanilla JavaScript File -->
   <script src="script.js"></script>
 </body>
 </html>
